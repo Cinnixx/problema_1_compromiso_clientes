@@ -1,1 +1,2 @@
 # problema_1_compromiso_clientes
+Solución al Problema 1 de la Fase 5 – Evaluación Final POA del curso Fundamentos de Programación (213022) de la UNAD, desarrollada en Python bajo el paradigma de programación estructurada. El programa procesa una matriz bidimensional con registros de sesiones de clientes (ID, duración en segundos y número de clics) y utiliza funciones modulares, ciclos iterativos y estructuras condicionales compuestas para clasificar el nivel de compromiso de cada usuario en Alto, Medio o Bajo, generando un informe estructurado en consola.
